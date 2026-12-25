@@ -1,4 +1,7 @@
 #!/bin/bash
+set -euo pipefail
+
+# Keeps the line breaks in browsers: <style>body{white-space:pre-wrap;font-family:monospace}</style>
 #
 # Usage: curl https://pyenv.run | bash
 #
@@ -6,7 +9,7 @@
 #
 index_main() {
     set -e
-    curl -s -S -L https://raw.githubusercontent.com/pyenv/pyenv-installer/master/bin/pyenv-installer | bash
+    curl -s -S -L -f https://raw.githubusercontent.com/pyenv/pyenv-installer/master/bin/pyenv-installer | bash
 }
 
 index_main
